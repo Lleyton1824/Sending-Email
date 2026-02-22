@@ -21,12 +21,12 @@ try {
     $mail ->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
     $mail ->Port = 587;
 
-    $mail ->Username = "lleytonolkers@gmail.com";
-    $mail ->Password = "eizm vcyo cmgq olpf";
+    $mail ->Username = "you@example.com";
+    $mail ->Password = "password";
 
-    $mail ->setFrom("lleytonolkers@gmail.com", $name);
+    $mail ->setFrom("you@example.com", $name);
     $mail ->addReplyTo($email, $name);
-    $mail ->addAddress("lleytonolkers@gmail.com", "Lleyton");
+    $mail ->addAddress("you@example.com", "Lleyton");
 
     $mail ->Subject = $subject;
     $mail ->Body = $message;
